@@ -1,0 +1,191 @@
+2026-12-10T06:33:22.416780+00:00 run start wall 0.0 cpu 0.0
+2026-12-10T06:33:22.421690+00:00 mode 0.5 start wall 0.005 cpu 0.005
+mode 0.5 9.23296260799998
+2026-12-10T06:33:31.649854+00:00 save mode start wall 9.233 cpu 9.227
+2026-12-10T06:33:31.804655+00:00 save mode end wall 9.388 cpu 9.382
+2026-12-10T06:33:35.349870+00:00 run start wall 0.0 cpu 0.0
+2026-12-10T06:33:35.351658+00:00 mode 0.5114601918744076 start wall 0.002 cpu 0.002
+mode 0.5114601918744076 9.237625138000112
+2026-12-10T06:33:44.587761+00:00 save mode start wall 9.238 cpu 9.235
+2026-12-10T06:33:44.707932+00:00 save mode end wall 9.358 cpu 9.355
+Traceback (most recent call last):
+  File "/mnt/data/ccmt/bench_staged.py", line 1, in <module>
+    exec(open('pec_reselect.py').read().split('K,Y=ops(.5);A=')[0])
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 4, in <module>
+ValueError: could not convert string to float: 'x'
+2026-12-10T06:34:46.946512+00:00 run start wall 0.0 cpu 0.0
+2026-12-10T06:34:46.951258+00:00 mode 0.4896858273130332 start wall 0.005 cpu 0.005
+2026-12-10T06:35:20.441795+00:00 run start wall 0.0 cpu 0.0
+2026-12-10T06:35:20.444801+00:00 load modes start wall 0.003 cpu 0.003
+2026-12-10T06:35:20.540098+00:00 load modes end wall 0.098 cpu 0.098
+X 1.951690772999882
+Y 3.4114188140001716
+D 4.9962127130002045
+2026-12-10T06:35:29.428956+00:00 save interface_0 start wall 8.987 cpu 8.98
+2026-12-10T06:35:29.626597+00:00 save interface_0 end wall 9.185 cpu 9.172
+2026-12-10T06:36:46.383362+00:00 run start wall 0.0 cpu 0.0
+2026-12-10T06:36:46.385756+00:00 mode 0.4896858273130332 start wall 0.002 cpu 0.002
+Traceback (most recent call last):
+  File "/mnt/data/ccmt/bench_staged.py", line 34, in <module>
+    w=widths[i];stamp(f"mode {w} start");savepath=f"mode_{w:.12f}.npz";m=modes(w);stamp("save mode start");np.savez(savepath,*m);stamp("save mode end")
+                                                                         ~~~~~^^^
+  File "/mnt/data/ccmt/bench_staged.py", line 15, in modes
+    a,b=ops(width);v,u=la.eig((a@b).toarray());ix=np.argsort(-v.real);v=v[ix];u=u[:,ix];be=np.sqrt(v.astype(complex));be=np.where(be.imag<-1e-9,-be,be);t=(b@u)/be;cache[width]=(u,t,be);print('mode',width,perf_counter()-start,flush=True);return cache[width]
+                              ~~~~~~~~~~~~~^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_compressed.py", line 1005, in toarray
+    out = self._process_toarray_args(order, out)
+  File "/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_base.py", line 1523, in _process_toarray_args
+    return np.zeros(self.shape, dtype=self.dtype, order=order)
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 3.63 TiB for an array with shape (499500, 499500) and data type complex128
+2026-12-10T06:36:51.466715+00:00 run start wall 0.0 cpu 0.0
+2026-12-10T06:36:51.468662+00:00 mode 0.4896858273130332 start wall 0.002 cpu 0.002
+mode 0.4896858273130332 9.891128884999944
+2026-12-10T06:37:01.357957+00:00 save mode start wall 9.891 cpu 9.873
+2026-12-10T06:37:01.477489+00:00 save mode end wall 10.011 cpu 9.992
+2026-12-10T06:37:05.937221+00:00 run start wall 0.0 cpu 0.0
+2026-12-10T06:37:05.941388+00:00 load modes start wall 0.004 cpu 0.004
+2026-12-10T06:37:06.144119+00:00 load modes end wall 0.207 cpu 0.197
+X 2.0251325559997895
+Y 3.428482446000089
+D 4.831324904999747
+2026-12-10T06:37:14.581947+00:00 save interface_1 start wall 8.645 cpu 8.627
+2026-12-10T06:37:14.738155+00:00 save interface_1 end wall 8.801 cpu 8.784
+2026-12-10T06:38:11.427281+00:00 run start wall 0.0 cpu 0.0
+2026-12-10T06:38:11.431205+00:00 load modes start wall 0.004 cpu 0.004
+2026-12-10T06:38:11.573736+00:00 load modes end wall 0.146 cpu 0.144
+X 1.9713614960000996
+Y 3.4083718870001576
+D 4.848398794999866
+2026-12-10T06:38:19.998494+00:00 save interface_2 start wall 8.571 cpu 8.565
+2026-12-10T06:38:20.107514+00:00 save interface_2 end wall 8.68 cpu 8.672
+2026-12-10T06:38:23.311301+00:00 run start wall 0.0 cpu 0.0
+2026-12-10T06:38:23.314164+00:00 load modes start wall 0.003 cpu 0.003
+2026-12-10T06:38:23.417449+00:00 load modes end wall 0.106 cpu 0.104
+X 1.7264739350002856
+Y 3.1532490120002876
+D 4.6665866190001
+2026-12-10T06:38:31.677326+00:00 save interface_3 start wall 8.366 cpu 8.35
+2026-12-10T06:38:31.802251+00:00 save interface_3 end wall 8.491 cpu 8.474
+2026-12-10T06:38:36.323086+00:00 run start wall 0.0 cpu 0.0
+2026-12-10T06:38:36.325828+00:00 load modes start wall 0.003 cpu 0.003
+2026-12-10T06:38:36.484710+00:00 load modes end wall 0.162 cpu 0.153
+X 1.8256882129999212
+Y 3.2669085630000154
+D 4.689807858999757
+2026-12-10T06:38:44.678153+00:00 save interface_4 start wall 8.355 cpu 8.344
+2026-12-10T06:38:44.817656+00:00 save interface_4 end wall 8.495 cpu 8.482
+2026-12-10T06:38:48.035355+00:00 run start wall 0.0 cpu 0.0
+2026-12-10T06:38:48.037574+00:00 load cascade start wall 0.002 cpu 0.002
+2026-12-10T06:38:48.229926+00:00 load cascade end wall 0.195 cpu 0.189
+star start 0.19465775000026042
+star LU 1.4419047520000277
+2026-12-10T06:38:49.477315+00:00 solve x start wall 1.442 cpu 1.433
+2026-12-10T06:38:50.423452+00:00 solve x end wall 2.388 cpu 2.378
+solve x 0.9461819379998815
+2026-12-10T06:38:50.423555+00:00 rhs y start wall 2.388 cpu 2.378
+2026-12-10T06:38:51.345292+00:00 rhs y end wall 3.31 cpu 3.298
+rhs y 0.921815284999866
+2026-12-10T06:38:51.345399+00:00 solve y start wall 3.31 cpu 3.299
+2026-12-10T06:38:52.343533+00:00 solve y end wall 4.309 cpu 4.296
+solve y 0.9991121629996087
+2026-12-10T06:38:52.344538+00:00 out11 start wall 4.309 cpu 4.296
+2026-12-10T06:38:54.352434+00:00 out11 end wall 6.317 cpu 6.301
+out11 2.0083795379996445
+2026-12-10T06:38:54.353174+00:00 out12 start wall 6.318 cpu 6.301
+2026-12-10T06:38:56.268272+00:00 out12 end wall 8.233 cpu 8.212
+out12 1.9156445490002625
+2026-12-10T06:38:56.268850+00:00 out21 start wall 8.234 cpu 8.212
+2026-12-10T06:38:57.168839+00:00 out21 end wall 9.134 cpu 9.111
+out21 0.9000597419999394
+2026-12-10T06:38:57.169106+00:00 out22 start wall 9.134 cpu 9.112
+2026-12-10T06:38:58.228818+00:00 out22 end wall 10.194 cpu 10.171
+out22 1.0603467710002406
+2026-12-10T06:38:58.231424+00:00 save 1 start wall 10.196 cpu 10.173
+2026-12-10T06:38:58.363163+00:00 save 1 end wall 10.328 cpu 10.305
+2026-12-10T06:39:01.211501+00:00 run start wall 0.0 cpu 0.0
+2026-12-10T06:39:01.217921+00:00 load cascade start wall 0.007 cpu 0.006
+2026-12-10T06:39:01.491096+00:00 load cascade end wall 0.28 cpu 0.27
+star start 0.27967806499964354
+star LU 1.5584801019999759
+2026-12-10T06:39:02.770032+00:00 solve x start wall 1.559 cpu 1.548
+2026-12-10T06:39:03.783547+00:00 solve x end wall 2.572 cpu 2.56
+solve x 1.0135360029998992
+2026-12-10T06:39:03.783648+00:00 rhs y start wall 2.572 cpu 2.56
+2026-12-10T06:39:04.683870+00:00 rhs y end wall 3.472 cpu 3.459
+rhs y 0.9002916899999036
+2026-12-10T06:39:04.683967+00:00 solve y start wall 3.472 cpu 3.459
+2026-12-10T06:39:05.701605+00:00 solve y end wall 4.49 cpu 4.475
+solve y 1.0177118749998044
+2026-12-10T06:39:05.701703+00:00 out11 start wall 4.49 cpu 4.475
+2026-12-10T06:39:07.575382+00:00 out11 end wall 6.364 cpu 6.346
+out11 1.8739171689999239
+2026-12-10T06:39:07.575907+00:00 out12 start wall 6.364 cpu 6.347
+2026-12-10T06:39:09.440359+00:00 out12 end wall 8.229 cpu 8.209
+out12 1.8648974809998435
+2026-12-10T06:39:09.440967+00:00 out21 start wall 8.229 cpu 8.209
+2026-12-10T06:39:10.360146+00:00 out21 end wall 9.149 cpu 9.127
+out21 0.9192690519998905
+2026-12-10T06:39:10.360266+00:00 out22 start wall 9.149 cpu 9.127
+2026-12-10T06:39:11.290508+00:00 out22 end wall 10.079 cpu 10.057
+out22 0.930325208999875
+2026-12-10T06:39:11.291673+00:00 save 2 start wall 10.08 cpu 10.058
+2026-12-10T06:39:11.428122+00:00 save 2 end wall 10.217 cpu 10.193
+2026-12-10T06:39:14.157705+00:00 run start wall 0.0 cpu 0.0
+2026-12-10T06:39:14.161281+00:00 load cascade start wall 0.004 cpu 0.004
+2026-12-10T06:39:14.463810+00:00 load cascade end wall 0.306 cpu 0.305
+star start 0.3061865580002632
+star LU 1.6634827180000684
+2026-12-10T06:39:15.821239+00:00 solve x start wall 1.664 cpu 1.661
+2026-12-10T06:39:16.787645+00:00 solve x end wall 2.63 cpu 2.626
+solve x 0.9664593329998752
+2026-12-10T06:39:16.787756+00:00 rhs y start wall 2.63 cpu 2.626
+2026-12-10T06:39:17.687530+00:00 rhs y end wall 3.53 cpu 3.525
+rhs y 0.8998433880001357
+2026-12-10T06:39:17.687623+00:00 solve y start wall 3.53 cpu 3.525
+2026-12-10T06:39:18.665575+00:00 solve y end wall 4.508 cpu 4.502
+solve y 0.9780228859999625
+2026-12-10T06:39:18.665668+00:00 out11 start wall 4.508 cpu 4.502
+2026-12-10T06:39:20.468795+00:00 out11 end wall 6.311 cpu 6.304
+out11 1.8034275959998922
+2026-12-10T06:39:20.469119+00:00 out12 start wall 6.311 cpu 6.304
+2026-12-10T06:39:22.304238+00:00 out12 end wall 8.147 cpu 8.136
+out12 1.8351849410000796
+2026-12-10T06:39:22.304331+00:00 out21 start wall 8.147 cpu 8.136
+2026-12-10T06:39:23.194659+00:00 out21 end wall 9.037 cpu 9.026
+out21 0.8904003930001636
+2026-12-10T06:39:23.194754+00:00 out22 start wall 9.037 cpu 9.026
+2026-12-10T06:39:24.101380+00:00 out22 end wall 9.944 cpu 9.931
+out22 0.9066990960000112
+2026-12-10T06:39:24.102633+00:00 save 3 start wall 9.945 cpu 9.933
+2026-12-10T06:39:24.212740+00:00 save 3 end wall 10.055 cpu 10.042
+2026-12-10T06:39:27.798758+00:00 run start wall 0.0 cpu 0.0
+2026-12-10T06:39:27.801601+00:00 load cascade start wall 0.003 cpu 0.003
+2026-12-10T06:39:28.074499+00:00 load cascade end wall 0.276 cpu 0.274
+star start 0.2758230540002842
+star LU 1.5611065060002147
+2026-12-10T06:39:29.359919+00:00 solve x start wall 1.561 cpu 1.558
+2026-12-10T06:39:30.342075+00:00 solve x end wall 2.543 cpu 2.539
+solve x 0.9821978869999839
+2026-12-10T06:39:30.342229+00:00 rhs y start wall 2.543 cpu 2.539
+2026-12-10T06:39:31.273246+00:00 rhs y end wall 3.475 cpu 3.47
+rhs y 0.9310883240000294
+2026-12-10T06:39:31.273344+00:00 solve y start wall 3.475 cpu 3.47
+2026-12-10T06:39:32.329698+00:00 solve y end wall 4.531 cpu 4.525
+solve y 1.0564251069999955
+2026-12-10T06:39:32.329791+00:00 out11 start wall 4.531 cpu 4.525
+2026-12-10T06:39:34.293834+00:00 out11 end wall 6.495 cpu 6.486
+out11 1.9645758629999364
+2026-12-10T06:39:34.294497+00:00 out12 start wall 6.496 cpu 6.486
+2026-12-10T06:39:36.354980+00:00 out12 end wall 8.556 cpu 8.544
+out12 2.060587516999931
+2026-12-10T06:39:36.355269+00:00 out21 start wall 8.557 cpu 8.544
+2026-12-10T06:39:37.249549+00:00 out21 end wall 9.451 cpu 9.437
+out21 0.8943568429999686
+2026-12-10T06:39:37.249650+00:00 out22 start wall 9.451 cpu 9.437
+2026-12-10T06:39:38.148246+00:00 out22 end wall 10.35 cpu 10.334
+out22 0.8986688889999641
+2026-12-10T06:39:38.149223+00:00 save 4 start wall 10.35 cpu 10.335
+2026-12-10T06:39:38.294064+00:00 save 4 end wall 10.495 cpu 10.478
+RESULT 2 0.00041852361118964194 0.9995814763888098 -5.551115123125783e-16

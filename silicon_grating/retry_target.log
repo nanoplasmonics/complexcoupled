@@ -1,0 +1,19 @@
+1578 0.54 1770 (2.4702117319503527+1.764296252978518e-16j) 7.2420967809999865
+1578 0.464 1770 (2.3476780759009825-8.860165141179064e-17j) 14.051571970999987
+cascade 24.22397055299996
+factorized 25.74855284199998
+RESULT 1578 (-1.016755549310375+3.802659164050965e-17j) phase 3.141592653589793 logabs 0.01661672368100835 residual 3.935128379328656e-15 weight 0.7850015903449167
+RESULT 1578 (-0.9835205725488886+2.2929452547010815e-16j) phase 3.141592653589793 logabs -0.016616723681008572 residual 3.558713019530643e-15 weight 0.9219706050686785
+seconds 25.933487205999995
+Traceback (most recent call last):
+  File "/mnt/data/ccmt/retry_target.py", line 6, in <module>
+    a,b=ops(width);v,u=la.eig((a@b).toarray());ix=np.argsort(-v.real);v=v[ix];u=u[:,ix];beta=np.sqrt(v.astype(complex));beta=np.where(beta.imag<-1e-9,-beta,beta);t=(b@u)/beta;mm.append((u,t,beta));print(lam,width,len(v),beta[0]/k,perf_counter()-start,flush=True)
+        ~~~^^^^^^^
+  File "<string>", line 10, in ops
+  File "/mnt/data/ccmt/fdccmt.py", line 41, in ops
+    et,ez=s.mat(e)
+          ~~~~~^^^
+  File "/mnt/data/ccmt/fdccmt.py", line 36, in mat
+    ex=(e[:,:-1]*dy[:-1]+e[:,1:]*dy[1:])/2/dx[:,None]
+        ~~~~~~~~^~~~~~~~
+ValueError: operands could not be broadcast together with shapes (1769,1768) (59,) 

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="600" viewBox="0 0 1440 600"
+     font-family="DejaVu Sans, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <linearGradient id="ag" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#85898e"/>
+      <stop offset="0.5" stop-color="#e8ebee"/>
+      <stop offset="1" stop-color="#85898e"/>
+    </linearGradient>
+    <linearGradient id="sio2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#83acd1"/>
+      <stop offset="0.5" stop-color="#e2f1ff"/>
+      <stop offset="1" stop-color="#83acd1"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+
+  <!-- PML band and PEC wall -->
+  <rect x="132" y="97" width="1163" height="53" fill="#e8f0fa"/>
+  <line x1="132" y1="97" x2="1295" y2="97" stroke="#2f7fd6" stroke-width="2.5" stroke-dasharray="9 6"/>
+  <text x="1282" y="78" text-anchor="end" font-size="38" fill="#2a5ea8">PEC, ρ = a</text>
+  <text x="1282" y="136" text-anchor="end" font-size="38" fill="#2a5ea8">PML</text>
+
+  <!-- rho axis and the start of the z axis -->
+  <line x1="86" y1="322" x2="136" y2="322" stroke="#333" stroke-width="2" stroke-dasharray="9 6"/>
+  <line x1="106" y1="320" x2="106" y2="88" stroke="#333" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="78" y="86" text-anchor="middle" font-size="34" font-style="italic" fill="#111">ρ</text>
+
+  <!-- silica fibre: body, far end, near face -->
+  <ellipse cx="1255" cy="322" rx="67" ry="137" fill="url(#sio2)" stroke="#444" stroke-width="2"/>
+  <path d="M715,185 H1255 V459 H715 Z" fill="url(#sio2)"/>
+  <line x1="715" y1="185" x2="1255" y2="185" stroke="#444" stroke-width="2"/>
+  <line x1="715" y1="459" x2="1255" y2="459" stroke="#444" stroke-width="2"/>
+
+  <!-- z axis leaving the fibre end -->
+  <line x1="1322" y1="322" x2="1340" y2="322" stroke="#333" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="1364" y="333" text-anchor="middle" font-size="34" font-style="italic" fill="#111">z</text>
+
+  <!-- silver wire: body, end on the fibre face, near face -->
+  <ellipse cx="715" cy="322" rx="67" ry="137" fill="#9bbfdf" stroke="#444" stroke-width="2"/>
+  <path d="M171,257 H715 A33,65 0 0 1 715,387 H171 Z" fill="url(#ag)"/>
+  <line x1="171" y1="257" x2="715" y2="257" stroke="#444" stroke-width="2"/>
+  <line x1="171" y1="387" x2="715" y2="387" stroke="#444" stroke-width="2"/>
+  <path d="M715,257 A33,65 0 0 1 715,387" fill="none" stroke="#444" stroke-width="2"/>
+  <path d="M715,257 A33,65 0 0 0 715,387" fill="none" stroke="#444" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>
+  <ellipse cx="171" cy="322" rx="33" ry="65" fill="#b8bdc3" stroke="#444" stroke-width="2"/>
+
+  <!-- labels -->
+  <text x="442" y="436" text-anchor="middle" font-size="40" fill="#111">Ag</text>
+  <text x="997" y="508" text-anchor="middle" font-size="40" fill="#111">SiO₂</text>
+</svg>

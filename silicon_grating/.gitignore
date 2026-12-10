@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+mode_*.npz
+checkpoint_*.npz
+*.reproduced.log
